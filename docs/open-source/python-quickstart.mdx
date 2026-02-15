@@ -1,0 +1,80 @@
+---
+title: Python SDK Quickstart
+description: 'Get started with Mem0 quickly!'
+icon: "python"
+iconType: "solid"
+---
+
+Get started with Mem0's Python SDK in under 5 minutes. This guide shows you how to install Mem0 and store your first memory.
+
+## Prerequisites
+
+- Python 3.8 or higher
+- OpenAI API key ([Get one here](https://platform.openai.com/api-keys))
+
+## Installation
+
+<Steps>
+<Step title="Install via pip">
+```bash
+pip install mem0ai
+```
+</Step>
+
+<Step title="Set your API key">
+```python
+import os
+from mem0 import Memory
+
+os.environ["OPENAI_API_KEY"] = "your-api-key"
+m = Memory()
+```
+</Step>
+
+<Step title="Add your first memory">
+```python
+messages = [
+    {"role": "user", "content": "Hi, I'm Alex. I love basketball and gaming."},
+    {"role": "assistant", "content": "Hey Alex! I'll remember your interests."}
+]
+
+result = m.add(messages, user_id="alex")
+print(result)
+```
+
+**Output:**
+```json
+{
+    "results": [
+        {
+            "id": "mem_123abc",
+            "memory": "Name is Alex. Enjoys basketball and gaming.",
+            "event": "ADD"
+        }
+    ]
+}
+```
+</Step>
+</Steps>
+
+## What's Next?
+
+<CardGroup cols={3}>
+<Card title="Memory Operations" icon="database" href="/open-source/overview">
+Learn how to search, update, and manage memories with full CRUD operations
+</Card>
+
+<Card title="Configuration" icon="sliders" href="/open-source/configuration">
+Customize Mem0 with different LLMs, vector stores, and embedders for production use
+</Card>
+
+<Card title="Advanced Features" icon="sparkles" href="/open-source/features/async-memory">
+Explore async support, graph memory, and multi-agent memory organization
+</Card>
+</CardGroup>
+
+## Additional Resources
+
+- **[OpenAI Compatibility](/open-source/features/openai_compatibility)** - Use Mem0 with OpenAI-compatible chat completions
+- **[Contributing Guide](/contributing/development)** - Learn how to contribute to Mem0
+- **[Examples](/examples/mem0-with-ollama)** - See Mem0 in action with Ollama and other integrations
