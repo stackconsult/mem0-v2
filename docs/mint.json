@@ -1,0 +1,260 @@
+{
+  "$schema": "https://mintlify.com/schema.json",
+  "name": "Embedchain",
+  "logo": {
+    "dark": "/logo/dark.svg",
+    "light": "/logo/light.svg",
+    "href": "https://github.com/embedchain/embedchain"
+  },
+  "favicon": "/favicon.png",
+  "colors": {
+    "primary": "#3B2FC9",
+    "light": "#6673FF",
+    "dark": "#3B2FC9",
+    "background": {
+      "dark": "#0f1117",
+      "light": "#fff"
+    }
+  },
+  "modeToggle": {
+    "default": "dark"
+  },
+  "openapi": [
+    "/rest-api.json"
+  ],
+  "metadata": {
+    "og:image": "/images/og.png",
+    "twitter:site": "@embedchain"
+  },
+  "tabs": [
+    {
+      "name": "Examples",
+      "url": "examples"
+    },
+    {
+      "name": "API Reference",
+      "url": "api-reference"
+    }
+  ],
+  "anchors": [
+    {
+      "name": "Talk to founders",
+      "icon": "calendar",
+      "url": "https://cal.com/taranjeetio/ec"
+    },
+    {
+      "name": "Join our slack",
+      "icon": "slack",
+      "url": "https://join.slack.com/t/embedchain/shared_invite/zt-22uwz3c46-Zg7cIh5rOBteT_xe1jwLDw"
+    },
+    {
+      "name": "Join our discord",
+      "icon": "discord",
+      "url": "https://discord.gg/CUU9FPhRNt"
+    }
+  ],
+  "topbarLinks": [
+    {
+      "name": "GitHub",
+      "url": "https://github.com/embedchain/embedchain"
+    }
+  ],
+  "topbarCtaButton": {
+    "name": "Join our slack",
+    "url": "https://join.slack.com/t/embedchain/shared_invite/zt-22uwz3c46-Zg7cIh5rOBteT_xe1jwLDw"
+  },
+  "primaryTab": {
+    "name": "Documentation"
+  },
+  "navigation": [
+    {
+      "group": "Get Started",
+      "pages": [
+        "get-started/introduction",
+        "get-started/quickstart",
+        {
+        "group": "🔗 Integrations",
+          "pages": [
+            "integration/langsmith",
+            "integration/chainlit",
+            "integration/streamlit-mistral"
+          ]
+        },
+        "get-started/faq"
+      ]
+    },
+    {
+      "group": "Deployment",
+      "pages": [
+        "get-started/deployment",
+        "deployment/fly_io",
+        "deployment/modal_com",
+        "deployment/render_com",
+        "deployment/streamlit_io",
+        "deployment/embedchain_ai",
+        "deployment/gradio_app",
+        "deployment/huggingface_spaces"
+      ]
+    },
+    {
+      "group": "Use cases",
+      "pages": [
+        "use-cases/chatbots",
+        "use-cases/question-answering",
+        "use-cases/semantic-search"
+      ]
+    },
+    {
+      "group": "Components",
+      "pages": [
+        {
+          "group": "Data sources",
+          "pages": [
+            "components/data-sources/overview",
+            {
+              "group": "Data types",
+              "pages": [
+                "components/data-sources/csv",
+                "components/data-sources/json",
+                "components/data-sources/docs-site",
+                "components/data-sources/docx",
+                "components/data-sources/mdx",
+                "components/data-sources/notion",
+                "components/data-sources/pdf-file",
+                "components/data-sources/qna",
+                "components/data-sources/sitemap",
+                "components/data-sources/text",
+                "components/data-sources/web-page",
+                "components/data-sources/openapi",
+                "components/data-sources/youtube-video",
+                "components/data-sources/discourse",
+                "components/data-sources/substack",
+                "components/data-sources/discord",
+                "components/data-sources/beehiiv",
+                "components/data-sources/directory"
+              ]
+            },
+            "components/data-sources/data-type-handling"
+          ]
+        },
+        "components/llms",
+        "components/vector-databases",
+        "components/embedding-models"
+      ]
+    },
+    {
+      "group": "Community",
+      "pages": [
+        "community/connect-with-us"
+      ]
+    },
+    {
+      "group": "Examples",
+      "pages": [
+        "examples/notebooks-and-replits",
+        {
+          "group": "REST API Service",
+          "pages": [
+            "examples/rest-api/getting-started",
+            "examples/rest-api/create",
+            "examples/rest-api/get-all-apps",
+            "examples/rest-api/add-data",
+            "examples/rest-api/get-data",
+            "examples/rest-api/query",
+            "examples/rest-api/deploy",
+            "examples/rest-api/delete",
+            "examples/rest-api/check-status"
+          ]
+        },
+        "examples/full_stack",
+        "examples/openai-assistant",
+        "examples/opensource-assistant"
+      ]
+    },
+    {
+      "group": "Chatbots",
+      "pages": [
+        "examples/discord_bot",
+        "examples/slack_bot",
+        "examples/telegram_bot",
+        "examples/whatsapp_bot",
+        "examples/poe_bot"
+      ]
+    },
+    {
+      "group": "Showcase",
+      "pages": [
+        "examples/showcase"
+      ]
+    },
+    {
+      "group": "API Reference",
+      "pages": [
+        "api-reference/pipeline/overview",
+        {
+          "group": "Pipeline methods",
+          "pages": [
+            "api-reference/pipeline/add",
+            "api-reference/pipeline/query",
+            "api-reference/pipeline/chat",
+            "api-reference/pipeline/search",
+            "api-reference/pipeline/deploy",
+            "api-reference/pipeline/reset",
+            "api-reference/pipeline/delete"
+          ]
+        },
+        "api-reference/store/openai-assistant",
+        "api-reference/store/ai-assistants",
+        "api-reference/advanced/configuration"
+      ]
+    },
+    {
+      "group": "Contributing",
+      "pages": [
+        "contribution/guidelines",
+        "contribution/dev",
+        "contribution/docs",
+        "contribution/python",
+        "contribution/javascript"
+      ]
+    },
+    {
+      "group": "Product",
+      "pages": [
+        "product/release-notes"
+      ]
+    }
+  ],
+  "footerSocials": {
+    "website": "https://embedchain.ai",
+    "github": "https://github.com/embedchain/embedchain",
+    "slack": "https://join.slack.com/t/embedchain/shared_invite/zt-22uwz3c46-Zg7cIh5rOBteT_xe1jwLDw",
+    "discord": "https://discord.gg/6PzXDgEjG5",
+    "twitter": "https://twitter.com/embedchain",
+    "linkedin": "https://www.linkedin.com/company/embedchain"
+  },
+  "isWhiteLabeled": true,
+  "analytics": {
+    "posthog": {
+      "apiKey": "phc_PHQDA5KwztijnSojsxJ2c1DuJd52QCzJzT2xnSGvjN2",
+      "apiHost": "https://app.embedchain.ai/ingest"
+    }
+  },
+  "feedback": {
+    "suggestEdit": true,
+    "raiseIssue": true,
+    "thumbsRating": true
+  },
+  "search": {
+    "prompt": "✨ Search embedchain docs..."
+  },
+  "api": {
+    "baseUrl": "http://localhost:8080"
+  },
+  "redirects": [
+    {
+      "source": "/changelog/command-line",
+      "destination": "/get-started/introduction"
+    }
+  ]
+}
